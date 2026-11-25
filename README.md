@@ -27,7 +27,7 @@ Yo casi solo hablo con el supervisor, y él les pasa el trabajo a los demás.
 
 ## Skills que comparto
 
-**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/07ab3e561f4cf8ccb828d12951c87f56d9a41636`
+**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/50d39a5604acd5f2d3f9271f5cdd66249a8fbd98`
 
 Con tantos chats juntos me topé con problemas reales: gastaban tokens rehaciendo trabajo, se equivocaban de fecha, me mandaban a hacer cosas que ellos podían hacer, me daban reportes viejos y no sabían lo que hacía el chat de al lado. Para cada problema hice una skill y aquí las dejo abiertas para tu Claude Code. Casi todas son solo instrucciones (hora-exacta, skill-harvest y session-watchdog traen scripts cortos de Python), en inglés y en español, con licencia MIT.
 
@@ -36,6 +36,8 @@ Con tantos chats juntos me topé con problemas reales: gastaban tokens rehaciend
 | [do-it-now](https://github.com/RabbitDesigns22/do-it-now) | Le das una orden y la empieza en ese mismo turno: nada de "queda anotado para el lunes" |
 | [build-on-what-worked](https://github.com/RabbitDesigns22/build-on-what-worked) | Parte de lo que ya te funcionó, cumple cada punto, lo supera en uno y te muestra la comparación; nada entregado al 50% |
 | [google-ads-one-change](https://github.com/RabbitDesigns22/google-ads-one-change) | Mejora una campaña chica de Google Ads: primero revisa la medición y luego hace un solo cambio, con tu sí, y lo mide |
+| [change-without-breaking](https://github.com/RabbitDesigns22/change-without-breaking) | Arregla lo que pediste sin romper lo que ya funcionaba, y lo prueba: punto de regreso, frases parecidas, antes y después |
+| [pimp-my-claude](https://github.com/RabbitDesigns22/pimp-my-claude) | Cada chat carga solo los plugins y conectores que algo usa; se quitan uno por uno, con tu sí, sin borrar conectores por accidente |
 | [one-pass](https://github.com/RabbitDesigns22/one-pass) | Bien a la primera: deja de gastar tokens rehaciendo, releyendo y reintentando a ciegas |
 | [hora-exacta](https://github.com/RabbitDesigns22/hora-exacta) | Cada mensaje llega con la fecha y la hora reales; no programa nada en el día equivocado |
 | [hands-on](https://github.com/RabbitDesigns22/hands-on) | El agente hace él todo lo que puede y solo te pide lo que de verdad no puede (códigos, claves, pagos) |
