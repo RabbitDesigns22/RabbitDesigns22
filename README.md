@@ -27,9 +27,9 @@ Yo casi solo hablo con el supervisor, y él les pasa el trabajo a los demás.
 
 ## Skills que comparto
 
-**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/50d39a5604acd5f2d3f9271f5cdd66249a8fbd98`
+**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/fa184bb0ca62687d2966a56ef027df381d61a5c2`
 
-Con tantos chats juntos me topé con problemas reales: gastaban tokens rehaciendo trabajo, se equivocaban de fecha, me mandaban a hacer cosas que ellos podían hacer, me daban reportes viejos y no sabían lo que hacía el chat de al lado. Para cada problema hice una skill y aquí las dejo abiertas para tu Claude Code. Casi todas son solo instrucciones (hora-exacta, skill-harvest y session-watchdog traen scripts cortos de Python), en inglés y en español, con licencia MIT.
+Con tantos chats juntos me topé con problemas reales: gastaban tokens rehaciendo trabajo, se equivocaban de fecha, me mandaban a hacer cosas que ellos podían hacer, me daban reportes viejos y no sabían lo que hacía el chat de al lado. Para cada problema hice una skill y aquí las dejo abiertas para tu Claude Code. Casi todas son solo instrucciones (hora-exacta, skill-harvest, session-watchdog y browser-file-upload traen scripts cortos de Python), en inglés y en español, con licencia MIT.
 
 | Skill | El problema que resuelve |
 |---|---|
@@ -43,6 +43,7 @@ Con tantos chats juntos me topé con problemas reales: gastaban tokens rehaciend
 | [hands-on](https://github.com/RabbitDesigns22/hands-on) | El agente hace él todo lo que puede y solo te pide lo que de verdad no puede (códigos, claves, pagos) |
 | [no-obvious-questions](https://github.com/RabbitDesigns22/no-obvious-questions) | El agente deja de preguntarte lo que ya sabe o puede buscar; lo que sí, una vez y con su recomendación |
 | [captcha-handoff](https://github.com/RabbitDesigns22/captcha-handoff) | Tú le das a "no soy un robot" y el agente sigue solo, sin que le escribas "listo" |
+| [browser-file-upload](https://github.com/RabbitDesigns22/browser-file-upload) | El agente sube él mismo los archivos de tu compu a una página (galería, portada, anuncio), comprobando que llegaron completos, en vez de pedírtelo |
 | [easy-for-them](https://github.com/RabbitDesigns22/easy-for-them) | Cuando una persona tiene que hacer algo: enlace directo, una acción por línea, mensaje listo para reenviar |
 | [one-answer](https://github.com/RabbitDesigns22/one-answer) | Una sola respuesta ya pensada, en vez de plan, corrección y otro plan |
 | [never-twice](https://github.com/RabbitDesigns22/never-twice) | Un registro de errores compartido para que el mismo error no pase dos veces |
@@ -70,7 +71,7 @@ Cada una se instala con una línea. Por ejemplo:
 
 ```bash
 npx skills@1.8.1 add https://github.com/RabbitDesigns22/one-pass/tree/d6926dcb72618daa5016f6ab2c9a7b3a8e848ad6 -g -y
-npx skills@1.8.1 add https://github.com/RabbitDesigns22/hands-on/tree/b7286f074fe8c159392ac918a25de6b29af1d678 -g -y
+npx skills@1.8.1 add https://github.com/RabbitDesigns22/hands-on/tree/ab889582a46452407085bf9c8f34fecc43bc4634 -g -y
 npx skills@1.8.1 add https://github.com/RabbitDesigns22/report-now/tree/9ab49551ea7de3b65d207b0b6da8906374da5146 -g -y
 ```
 
