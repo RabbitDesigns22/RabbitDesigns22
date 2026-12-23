@@ -1,35 +1,21 @@
-<h1 align="center">Hola, soy Eduardo</h1>
+<h1 align="center">Eduardo · Rabbit Designs</h1>
 
 <p align="center">
-  Soy venezolano y vivo en Puebla, México. Tengo una agencia, <a href="https://rabbit-designs.com">Rabbit Designs</a>, y la saco adelante desde mi casa con un equipo de chats de Claude.<br>
-  Hacemos anuncios de Meta y Google, contenido, páginas web y apps para negocios de México, Perú, Costa Rica y Venezuela.
+  Anuncios de Meta y Google que hacen que te escriban por WhatsApp, páginas web y apps para negocios.
 </p>
 
 <p align="center">
   <a href="https://rabbit-designs.com"><img src="https://img.shields.io/badge/Web-rabbit--designs.com-111111?style=for-the-badge" alt="Web"></a>
   <a href="https://www.instagram.com/rabbitdesigns.art/"><img src="https://img.shields.io/badge/Instagram-rabbitdesigns.art-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram de Rabbit Designs"></a>
-  <a href="https://www.instagram.com/addelis1988/"><img src="https://img.shields.io/badge/Mi%20historia-@addelis1988-833AB4?style=for-the-badge&logo=instagram&logoColor=white" alt="Mi Instagram personal"></a>
 </p>
 
 ---
-
-## Cómo trabajo
-
-Tengo más de 15 chats de Claude abiertos todo el día, y cada uno tiene su trabajo:
-
-- Cada cliente tiene su chat. Ese chat le diseña los posts, las historias y los videos de la semana para sus anuncios de Meta.
-- Un chat supervisor reparte las órdenes y revisa cada pieza antes de que salga. Si algo no llega a 9 de 10, se lo devuelve al chat que la hizo.
-- Un planificador programa todo en Facebook e Instagram.
-- Otros chats hacen páginas web, revisan campañas de Google Ads, cuidan las apps o estudian el negocio de cada cliente.
-- Algunas tareas corren solas de madrugada. Si pasa algo urgente, me avisa un bot por Telegram, con voz.
-
-Yo casi solo hablo con el supervisor, y él les pasa el trabajo a los demás.
 
 ## Skills que comparto
 
 **Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/fa184bb0ca62687d2966a56ef027df381d61a5c2`
 
-Con tantos chats juntos me topé con problemas reales: gastaban tokens rehaciendo trabajo, se equivocaban de fecha, me mandaban a hacer cosas que ellos podían hacer, me daban reportes viejos y no sabían lo que hacía el chat de al lado. Para cada problema hice una skill y aquí las dejo abiertas para tu Claude Code. Casi todas son solo instrucciones (hora-exacta, skill-harvest, session-watchdog y browser-file-upload traen scripts cortos de Python), en inglés y en español, con licencia MIT.
+Skills abiertas para Claude Code, en inglés y en español, con licencia MIT.
 
 | Skill | El problema que resuelve |
 |---|---|
