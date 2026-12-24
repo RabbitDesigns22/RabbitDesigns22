@@ -13,7 +13,7 @@
 
 ## Skills que comparto
 
-**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/fa184bb0ca62687d2966a56ef027df381d61a5c2`
+**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/b809517b18b40b8517c0dd92cf285043d41cfad0`
 
 Skills abiertas para Claude Code, en inglés y en español, con licencia MIT.
 
