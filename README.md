@@ -13,7 +13,7 @@
 
 ## Skills que comparto
 
-**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/b809517b18b40b8517c0dd92cf285043d41cfad0`
+**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/0473ccfff02d0aaf095b559ef60b9312fa273445`
 
 Skills abiertas para Claude Code, en inglés y en español, con licencia MIT.
 
@@ -39,6 +39,7 @@ Skills abiertas para Claude Code, en inglés y en español, con licencia MIT.
 | [small-budget-ads](https://github.com/RabbitDesigns22/small-budget-ads) | Reglas para decidir qué anuncio de Meta apagar cuando el presupuesto es chico (1 a 5 dólares al día) |
 | [study-first](https://github.com/RabbitDesigns22/study-first) | Que estudie a fondo lo que pediste y lea completo antes de responder: punto por punto, sin inventar detalles |
 | [session-watchdog](https://github.com/RabbitDesigns22/session-watchdog) | Despierta solo a los chats que se quedaron pegados a medias; a los que terminaron no los toca |
+| [heavy-job-turns](https://github.com/RabbitDesigns22/heavy-job-turns) | Muchos chats en una sola computadora: los renders y las pruebas pesadas hacen fila en vez de trabarla |
 | [skill-harvest](https://github.com/RabbitDesigns22/skill-harvest) | Lee todos tus chats y encuentra las skills que te faltan o que tus chats olvidan cargar |
 | [whatsapp-number-onboarding](https://github.com/RabbitDesigns22/whatsapp-number-onboarding) | Conecta el WhatsApp de un cliente a la API de Meta en el orden seguro, con los códigos de error reales |
 | [published-vs-planned](https://github.com/RabbitDesigns22/published-vs-planned) | Solo dice "publicado" de lo que vio en vivo en la página pública; Facebook e Instagram por separado |
