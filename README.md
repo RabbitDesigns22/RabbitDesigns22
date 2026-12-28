@@ -13,7 +13,7 @@
 
 ## Skills que comparto
 
-**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/0473ccfff02d0aaf095b559ef60b9312fa273445`
+**Todas juntas en un solo repo: [claude-skills](https://github.com/RabbitDesigns22/claude-skills)** · `npx skills@1.8.1 add https://github.com/RabbitDesigns22/claude-skills/tree/c3d30ac9e43470c13d6b6fc68ee7c81509c1a97e`
 
 Skills abiertas para Claude Code, en inglés y en español, con licencia MIT.
 
@@ -58,7 +58,7 @@ Cada una se instala con una línea. Por ejemplo:
 
 ```bash
 npx skills@1.8.1 add https://github.com/RabbitDesigns22/one-pass/tree/d6926dcb72618daa5016f6ab2c9a7b3a8e848ad6 -g -y
-npx skills@1.8.1 add https://github.com/RabbitDesigns22/hands-on/tree/ab889582a46452407085bf9c8f34fecc43bc4634 -g -y
+npx skills@1.8.1 add https://github.com/RabbitDesigns22/hands-on/tree/dc8e110198c066a3d38dee82ac05fa367b3023b3 -g -y
 npx skills@1.8.1 add https://github.com/RabbitDesigns22/report-now/tree/9ab49551ea7de3b65d207b0b6da8906374da5146 -g -y
 ```
 
